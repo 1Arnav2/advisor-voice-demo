@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Listen: an AI advisor reads two findings">
+<meta property="og:description" content="A 52-second synthetic demo. NYU Tandon TMI Capstone.">
+<meta property="og:image" content="https://1arnav2.github.io/advisor-voice-demo/advisor.jpg">
+<title>Listen: an AI advisor reads two findings</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 20px;
+    background: #f6f7f9;
+    color: #1d2430;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5;
+    text-align: center;
+  }
+  main { width: 100%; max-width: 420px; }
+  img {
+    display: block;
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 24px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 16px rgba(29, 36, 48, 0.15);
+  }
+  h1 { font-size: 1.5rem; line-height: 1.25; margin: 0 0 4px; text-wrap: balance; }
+  .length { margin: 0 0 20px; font-size: 0.85rem; color: #6b7380; }
+  .note + .note { margin-top: 4px; }
+  details { margin: 0 0 20px; text-align: left; background: #fff; border-radius: 12px; padding: 12px 16px; }
+  summary { cursor: pointer; font-weight: 600; text-align: center; }
+  details p { margin-top: 12px; color: #1d2430; }
+  audio { width: 100%; margin: 0 0 16px; }
+  p { margin: 0; font-size: 0.95rem; color: #4a5361; }
+  footer { margin-top: 40px; font-size: 0.8rem; color: #6b7380; }
+</style>
+</head>
+<body>
+<main>
+  <img src="advisor.jpg" width="600" height="600" alt="Portrait of the AI advisor">
+  <h1>Listen: an AI advisor reads two findings</h1>
+  <p class="length">52 seconds</p>
+  <audio controls preload="metadata" src="advisor-demo-findings.mp3">
+    Your browser cannot play this audio. <a href="advisor-demo-findings.mp3">Download the MP3</a>.
+  </audio>
+  <details>
+    <summary>Read along</summary>
+    <p>After accounting for costs, only about 3 cents of every dollar of sales is left. That leaves little room if sales slow down or costs go up. You might consider going through your costs, one line item at a time, such as rent, utilities, materials, professional fees, etc. to see which could be lowered or are no longer needed. Your accountant can help you to further evaluate the situation.</p>
+    <p>I compared your current financial statements with the previous statements you shared. Here's what stood out.</p>
+    <p>Compared with your previous statements, your margin on each sale has gone from 41% to 33%. In other words, more of each sale now goes to direct costs. You might consider looking at your prices and supplier costs together. Your accountant can help you to further evaluate the situation.</p>
+  </details>
+  <p class="note">Synthetic demo. The business and its numbers are made up.</p>
+  <p class="note">The advisor's face and voice are AI-generated.</p>
+</main>
+<footer>NYU Tandon · TMI Capstone</footer>
+</body>
+</html>
