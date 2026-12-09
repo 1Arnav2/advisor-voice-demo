@@ -242,6 +242,15 @@
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after { animation: none !important; transition: none !important; }
   }
+
+  /* ---------- Concept spot video ---------- */
+  .spot { max-width: 880px; margin: 40px auto 48px; padding: 0 18px; text-align: center; }
+  .spot .eyebrow { margin-bottom: 6px; }
+  .spot h2 { font-size: clamp(1.2rem, 3.6vw, 1.5rem); margin: 0 0 6px; color: var(--navy); letter-spacing: -.01em; }
+  .spot p.sub { margin: 0 auto 16px; color: var(--muted); font-size: .92rem; max-width: 34em; }
+  .spot .frame { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); background: #0f2a4a; aspect-ratio: 16 / 9; }
+  .spot video { display: block; width: 100%; height: 100%; object-fit: contain; background: #0f2a4a; }
+  .spot .note { margin-top: 10px; font-size: .78rem; color: #6b7380; }
 </style>
 </head>
 <body>
@@ -338,6 +347,21 @@
   <p>The advisor's face and voice are AI-generated.</p>
   <p class="brand">NYU Tandon · TMI Capstone</p>
 </footer>
+
+<!-- Concept spot video -->
+<section class="spot" aria-labelledby="spotTitle">
+  <p class="eyebrow">Concept spot</p>
+  <h2 id="spotTitle">See the advisor in a small business's day</h2>
+  <p class="sub">A 74-second film with subtitles on screen.</p>
+  <div class="frame">
+    <video controls playsinline preload="none" poster="winston-ad-poster.jpg" width="1920" height="1080">
+      <source src="winston-ad.mp4" type="video/mp4">
+      Your browser can't play this video. <a href="winston-ad.mp4">Download it instead.</a>
+    </video>
+  </div>
+  <p class="note">AI-generated people and scenes. Synthetic data.</p>
+</section>
+
 
 <!-- Statement viewer -->
 <div class="viewer hidden" id="viewer" role="dialog" aria-modal="true" aria-labelledby="vName">
